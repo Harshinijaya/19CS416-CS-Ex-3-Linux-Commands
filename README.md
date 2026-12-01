@@ -107,7 +107,7 @@ gedit <file_name>
 The `su` command provides administrative access to another user.
 
 **Syntax:**
-```bash
+```bash.
 su <username>
 ```
 
