@@ -16,6 +16,7 @@ ls
 ```
 
 **Output:**
+<img width="795" height="55" alt="image" src="https://github.com/user-attachments/assets/5f318cf6-352a-46dd-a295-b43d90bced31" />
 
 ### 2. `pwd` Command
 
@@ -27,6 +28,7 @@ pwd
 ```
 
 **Output:**
+<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/6714f7cd-a03c-45d8-b785-7d85bb31c219" />
 
 ### 3. `mkdir` Command
 
@@ -38,6 +40,7 @@ mkdir <directory_name>
 ```
 
 **Output:**
+<img width="811" height="153" alt="image" src="https://github.com/user-attachments/assets/652b41a7-4747-4084-bb06-db26d3ebad6d" />
 
 ### 4. `rmdir` Command
 
@@ -49,6 +52,7 @@ rmdir <directory_name>
 ```
 
 **Output:**
+<img width="795" height="210" alt="image" src="https://github.com/user-attachments/assets/7c9d165c-ae4d-4550-a515-bd4564649d96" />
 
 ### 5. `cd` Command
 
@@ -60,6 +64,7 @@ cd <directory_name>
 ```
 
 **Output:**
+<img width="666" height="206" alt="image" src="https://github.com/user-attachments/assets/d1086f49-2c8f-485c-9055-6e7633463ffb" />
 
 ### 6. `cat` Command
 
@@ -71,6 +76,7 @@ cat [OPTION]... [FILE]...
 ```
 
 **Output:**
+<img width="421" height="228" alt="image" src="https://github.com/user-attachments/assets/2c934448-f37a-4a74-9903-ff0a45a2e0e7" />
 
 ### 7. `cp` Command
 
@@ -82,6 +88,7 @@ cp <source_file> <destination_file>
 ```
 
 **Output:**
+<img width="352" height="243" alt="image" src="https://github.com/user-attachments/assets/f01ecaec-96ad-464c-8a2d-8101da799a0e" />
 
 ### 8. `gedit` Command
 
@@ -93,6 +100,7 @@ gedit <file_name>
 ```
 
 **Output:**
+<img width="511" height="87" alt="image" src="https://github.com/user-attachments/assets/ec14fedc-887c-49ff-8975-3483ab9732d4" />
 
 ### 9. `su` Command
 
@@ -104,6 +112,7 @@ su <username>
 ```
 
 **Output:**
+<img width="532" height="206" alt="image" src="https://github.com/user-attachments/assets/b2c17661-28cf-4a82-999a-6a435ec46371" />
 
 ### 10. `mv` Command
 
@@ -115,6 +124,7 @@ mv <file_name> <directory_path>
 ```
 
 **Output:**
+![Uploading image.png…]()
 
 ### 11. `rename` Command
 
@@ -126,6 +136,7 @@ rename 's/old-name/new-name/' <files>
 ```
 
 **Output:**
+![Uploading image.png…]()
 
 ### 12. `head` Command
 
